@@ -1,0 +1,20 @@
+# -------- VALID NORMAL --------
+TX1001,user17,1200,Toronto,grocery
+TX1002,user22,300,Vancouver,transport
+TX1003,user09,850,Montreal,food
+TX1004,user31,2000,Calgary,electronics
+TX1005,user44,450,Ottawa,shopping
+
+# -------- HIGH / MEDIUM RISK --------
+TX2001,user17,15000,LasVegas,luxury
+TX2002,user88,7200,Toronto,electronics
+TX2003,user17,11000,Toronto,luxury
+TX2004,user55,9800,NewYork,travel
+TX2005,user72,6000,Paris,luxury
+
+# -------- INVALID (validator should reject) --------
+TX3001,user10,-500,Toronto,grocery
+TX3002,user11,1200,,food
+TX3003,user12,abc,Toronto,shopping
+TX3004,user13,500
+TX3005,user14,800,Montreal,
